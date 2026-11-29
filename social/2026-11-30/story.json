@@ -1,0 +1,73 @@
+{
+  "title": "The Concrete Steep",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low hum drone",
+      "beats": [
+        {
+          "text": "Elias stood in the drafty hallway, feeling the weight of the house press against his chest like a damp woolen coat. This is fiction.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome slow zoom dark hallway dusty floorboards",
+          "stock_query": "dark hallway",
+          "animation_type": "zoom",
+          "duration_estimate": 13.431578947368422
+        },
+        {
+          "text": "From behind the padlocked cellar door, a familiar voice drifted up, sounding unhurried and warm, smelling of lavender and old, yellowed paper.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome close up old cellar door with heavy padlock",
+          "stock_query": "basement door lock",
+          "animation_type": "zoom",
+          "duration_estimate": 12.578947368421053
+        },
+        {
+          "text": "\"The tea is ready,\" she whispered, the vibration of the words rattling the latch even though the stairs had been sealed for years.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome low angle dark fog creeping under door",
+          "stock_query": "fog under door",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "He remembered the crew pouring the thick, grey slurry until the cellar was a solid block of stone to stop the foundation from sinking.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome texture of rough dried concrete wall",
+          "stock_query": "concrete wall",
+          "animation_type": "zoom",
+          "duration_estimate": 13.431578947368422
+        },
+        {
+          "text": "\"The tea is ready,\" the voice hummed again, followed by the rhythmic scrape of a silver spoon against the side of a porcelain cup.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome close up shaking metal padlock",
+          "stock_query": "shaking padlock",
+          "animation_type": "zoom",
+          "duration_estimate": 14.431578947368422
+        },
+        {
+          "text": "Elias turned the key and watched a hairline fracture split the solid concrete, revealing a single steaming cup nestled within the airless stone.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome slow zoom steam rising from concrete crack",
+          "stock_query": "steaming coffee cup",
+          "animation_type": "zoom",
+          "duration_estimate": 13.605263157894738
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
