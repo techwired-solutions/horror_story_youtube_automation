@@ -1,0 +1,73 @@
+{
+  "title": "The Beacon's Heavy Breath",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias sat in his coastal cabin, the December 2026 fog pressing against the glass like a heavy, wet shroud that refused to lift.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome foggy cabin window at night",
+          "stock_query": "foggy window night cabin",
+          "animation_type": "zoom",
+          "duration_estimate": 13.105263157894738
+        },
+        {
+          "text": "The old marine radio crackled to life, pulling a static-drenched voice from the coordinates where the Blackwood Beacon lighthouse sank years ago.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "close up vintage marine radio monochrome",
+          "stock_query": "vintage radio receiver",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "The light is still dry, the signal whispered, a low, rhythmic pulse that seemed to vibrate through the floorboards beneath his feet.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.2,
+          "image_prompt": "dark turbulent ocean waves monochrome",
+          "stock_query": "dark ocean waves",
+          "animation_type": "zoom",
+          "duration_estimate": 12.778947368421052
+        },
+        {
+          "text": "He checked the radar and saw nothing but the empty reef, yet the phrase 'the light is still dry' echoed again, much closer now.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "glowing green radar screen in dark room",
+          "stock_query": "maritime radar screen",
+          "animation_type": "zoom",
+          "duration_estimate": 14.431578947368422
+        },
+        {
+          "text": "A sudden, sodden weight hit the cabin door, and Elias realized the broadcast wasn't coming from the sea, but from the things following it.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.5,
+          "image_prompt": "wet hand print on wooden door monochrome",
+          "stock_query": "wooden door dark",
+          "animation_type": "zoom",
+          "duration_estimate": 14.131578947368421
+        },
+        {
+          "text": "He opened the latch to find his own bloated, saltwater-soaked double holding a rusted lantern, finally returned home from the depths to finish the watch.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "dark figure holding lantern in fog monochrome",
+          "stock_query": "man with lantern fog",
+          "animation_type": "zoom",
+          "duration_estimate": 15.157894736842106
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
