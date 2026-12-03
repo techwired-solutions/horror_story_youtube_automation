@@ -1,0 +1,63 @@
+{
+  "title": "The Developing Negative",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low dark drone",
+      "beats": [
+        {
+          "text": "This is a work of fiction. Elias kept his father’s 1994 polaroid on the nightstand, a silver-framed memory of a man who had been gone for nearly a decade.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "extreme close up of an old dusty polaroid in a silver frame on a wooden nightstand",
+          "stock_query": "old polaroid photo",
+          "animation_type": "zoom",
+          "duration_estimate": 16.063157894736843
+        },
+        {
+          "text": "He noticed the change first on Tuesday; his father’s eyes, once bright and alert, were now squeezed shut as if shielding against a sudden, piercing glare.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome close up of a man's face in an old photo with eyes tightly shut",
+          "stock_query": "vintage portrait close up",
+          "animation_type": "zoom",
+          "duration_estimate": 14.68421052631579
+        },
+        {
+          "text": "The light remembers, Elias whispered to the empty room, yet by Wednesday morning, his father had turned his head toward the lens with a look of pure, silent terror.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.1,
+          "image_prompt": "blurry old photograph showing a man looking over his shoulder with a terrified expression",
+          "stock_query": "creepy vintage photo",
+          "animation_type": "zoom",
+          "duration_estimate": 16.363157894736844
+        },
+        {
+          "text": "The photo now showed the living room door standing wide open, a dark rectangle where his father’s solid silhouette used to be before he vanished from the frame.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.8,
+          "image_prompt": "dark interior of a vintage house with an open doorway leading to pitch blackness",
+          "stock_query": "dark open door",
+          "animation_type": "zoom",
+          "duration_estimate": 16.53684210526316
+        },
+        {
+          "text": "The light remembers. Behind Elias, the heavy front door latch clicked open, letting in the biting, midnight chill of a room that should have been locked.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "close up of an old metal door latch turning slowly in a dark hallway",
+          "stock_query": "door handle turning dark",
+          "animation_type": "zoom",
+          "duration_estimate": 15.68421052631579
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
