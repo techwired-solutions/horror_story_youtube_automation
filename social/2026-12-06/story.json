@@ -1,0 +1,63 @@
+{
+  "title": "The Reservation in Room 412",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low frequency synth hum",
+      "beats": [
+        {
+          "text": "Elena walked the West Wing alone, drawn to Room 412, a space decommissioned years ago where the air always smelled of stale lilies. This is a work of fiction.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome dark hospital hallway with thick fog on the floor",
+          "stock_query": "dark hospital hallway",
+          "animation_type": "zoom",
+          "duration_estimate": 16.063157894736843
+        },
+        {
+          "text": "Every shift, she found the thin hospital blanket rumpled as if a restless sleeper had just departed, though the door remained locked. She smoothed the linens, reminding herself that the sheets stay cold.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome unmade hospital bed in a dark dusty room",
+          "stock_query": "hospital bed empty",
+          "animation_type": "zoom",
+          "duration_estimate": 18.36842105263158
+        },
+        {
+          "text": "On December 6, 2026, the room felt different, vibrating with a low hum that made her teeth ache as she felt a radiant, living heat from the mattress.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome close up of a hand reaching for a hospital bed",
+          "stock_query": "nurse hand hospital",
+          "animation_type": "zoom",
+          "duration_estimate": 15.53684210526316
+        },
+        {
+          "text": "She looked into the darkened window glass and saw her own reflection, already lying tucked under the covers with her eyes wide and vacant.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome reflection of a woman in a dark window glass",
+          "stock_query": "reflection in window",
+          "animation_type": "zoom",
+          "duration_estimate": 14.131578947368421
+        },
+        {
+          "text": "Elena finally realized the warmth was her own life filling the bed she had prepared for herself; the sheets stay cold no longer.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome empty hospital room fading into white fog",
+          "stock_query": "hospital room fog",
+          "animation_type": "zoom",
+          "duration_estimate": 14.105263157894738
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
