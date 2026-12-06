@@ -1,0 +1,73 @@
+{
+  "title": "The Static in the Hollow",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low dissonant hum",
+      "beats": [
+        {
+          "text": "The static was the first thing Elias noticed, a dry rasping sound that shouldn't exist because the baby monitor sat unplugged on the kitchen counter.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "A monochrome shot of an unplugged baby monitor sitting on a dark wooden kitchen counter, shallow depth of field.",
+          "stock_query": "dark kitchen night",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "Through the speaker, his daughter’s soft giggle drifted out, followed by the familiar rustle of flannel sheets, yet the nursery upstairs remained perfectly silent.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.9,
+          "image_prompt": "Slow zoom on a dark staircase leading upward into thick, swirling fog and shadows.",
+          "stock_query": "dark stairs",
+          "animation_type": "zoom",
+          "duration_estimate": 13.531578947368422
+        },
+        {
+          "text": "He picked up the plastic casing, feeling its cold, lifeless weight, but the small voice inside whispered his name with a sudden, sharp clarity.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.1,
+          "image_prompt": "A close-up of a man's hand gripping a plastic monitor, the screen dark and reflective in monochrome.",
+          "stock_query": "hand holding device",
+          "animation_type": "zoom",
+          "duration_estimate": 13.73157894736842
+        },
+        {
+          "text": "The screen is empty. Elias whispered the phrase to anchor himself as he climbed the stairs, the darkness of the hallway pressing against his trembling shoulders.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.0,
+          "image_prompt": "A slow pan down a long, monochrome hallway draped in shadows with a single door at the end.",
+          "stock_query": "scary hallway",
+          "animation_type": "zoom",
+          "duration_estimate": 14.68421052631579
+        },
+        {
+          "text": "He pushed the nursery door open to find the room completely vacant and the crib long gone, sold weeks after the accident that took her.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "An empty room with light through a window casting long, dramatic shadows on the bare floorboards.",
+          "stock_query": "empty room night",
+          "animation_type": "zoom",
+          "duration_estimate": 14.957894736842107
+        },
+        {
+          "text": "The laughter finally stopped when he realized the screen is empty, but his own reflection in the window was now holding a small, translucent hand.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "A monochrome reflection in a window pane showing a man and a faint, ghostly silhouette of a child beside him.",
+          "stock_query": "window reflection night",
+          "animation_type": "zoom",
+          "duration_estimate": 15.157894736842106
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
