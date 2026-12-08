@@ -1,0 +1,73 @@
+{
+  "title": "The Last Shift on Route 9",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias watched the December fog swallow the white lines of Route nine, his hands trembling slightly on the worn, leather steering wheel.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome bus interior, thick fog outside windows, slow zoom",
+          "stock_query": "bus windshield night fog",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "He missed the warmth of his home, but the road was the only thing left that felt real after so many years of night shifts.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "close up of driver hands on steering wheel, monochrome, long hold",
+          "stock_query": "man hands steering wheel",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "In the rearview mirror, the woman in the back row remained a silhouette against the frosted glass. 'The ticket is punched,' Elias whispered.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.0,
+          "image_prompt": "blurry silhouette of a passenger in back of bus, dark monochrome",
+          "stock_query": "dark bus interior back seat",
+          "animation_type": "zoom",
+          "duration_estimate": 13.105263157894738
+        },
+        {
+          "text": "He pulled into the final depot, cutting the engine until the only sound was the ticking of cooling metal against the freezing air.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "empty bus depot at night, thick rolling fog, monochrome",
+          "stock_query": "empty parking lot night fog",
+          "animation_type": "zoom",
+          "duration_estimate": 13.905263157894739
+        },
+        {
+          "text": "When he turned to face her, the woman reached out with hands made of moonlight, and Elias saw his own reflection was already fading.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.2,
+          "image_prompt": "spectral hand reaching forward in a dark bus, monochrome film grain",
+          "stock_query": "glowing hand reach dark",
+          "animation_type": "zoom",
+          "duration_estimate": 13.83157894736842
+        },
+        {
+          "text": "The ticket is punched, and Elias realized the long shift was finally over as the bus doors opened into a soft, endless white.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "driver badge on dashboard fading into white mist, monochrome",
+          "stock_query": "metal badge on dashboard",
+          "animation_type": "zoom",
+          "duration_estimate": 14.105263157894738
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
