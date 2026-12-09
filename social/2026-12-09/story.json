@@ -1,0 +1,73 @@
+{
+  "title": "The Postmarked Precedents",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "slow, atmospheric tension",
+      "beats": [
+        {
+          "text": "This is a work of fiction. Elias found the first envelope under his door on December 9th, 2026, though the postmark claimed it was sent a week later.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "a single white envelope on a dark wooden floor",
+          "stock_query": "envelope floor dark",
+          "animation_type": "zoom",
+          "duration_estimate": 15.53684210526316
+        },
+        {
+          "text": "Each morning brought a new letter detailing his mundane failures, written in his own frantic handwriting, describing things that had not happened yet.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "handwriting on yellowed paper in dim light",
+          "stock_query": "old letter handwriting",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "The ink is still wet, he whispered, touching the smudged blue script that predicted a heavy, metallic silence in his kitchen by midnight.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 0.8,
+          "image_prompt": "close up of a finger touching wet ink on paper",
+          "stock_query": "ink smudge paper",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "Terrified by the finality of the words, Elias reached for the gas valve behind the stove to prevent the leak the letter had promised.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "shadowy hands reaching behind an old stove",
+          "stock_query": "kitchen gas pipe",
+          "animation_type": "zoom",
+          "duration_estimate": 14.431578947368422
+        },
+        {
+          "text": "The rusted pipe snapped under his desperate grip, and as the room filled with a sweet, suffocating hiss, he understood the trap.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 0.8,
+          "image_prompt": "dark fog filling a small kitchen",
+          "stock_query": "gas leak steam dark",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "Elias sat on the floor, pulled out a pen, and began writing a warning for his past self, knowing the ink is still wet.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 0.5,
+          "image_prompt": "a man writing on the floor in a dark room",
+          "stock_query": "writing letter floor",
+          "animation_type": "zoom",
+          "duration_estimate": 13.131578947368421
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
