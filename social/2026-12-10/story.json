@@ -1,0 +1,63 @@
+{
+  "title": "The Cabin That Follows",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias walked through the thick December fog, his boots heavy on the damp earth. He found the cabin near the creek, its red door peeling.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome dark foggy forest with a small cabin, slow zoom",
+          "stock_query": "foggy forest cabin",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "\"The wood remembers,\" he muttered, noting the strange stillness of the forest as he marked the location on his digital map.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "close up of a weathered red wooden door in the fog, monochrome",
+          "stock_query": "old wooden door",
+          "animation_type": "zoom",
+          "duration_estimate": 11.852631578947369
+        },
+        {
+          "text": "Five miles later, the same red door stood at the ridge peak, impossible and identical. \"The wood remembers,\" he whispered, his voice dry as old paper.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome cabin on a high mountain ridge shrouded in mist, long hold",
+          "stock_query": "misty mountain cabin",
+          "animation_type": "zoom",
+          "duration_estimate": 14.48421052631579
+        },
+        {
+          "text": "He fled toward the valley, but the cabin appeared a third time, blocking the only trail out. The windows were dark, reflecting nothing but the gray mist.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome dark cabin blocking a narrow forest path, thick fog, slow zoom",
+          "stock_query": "dark woods path",
+          "animation_type": "zoom",
+          "duration_estimate": 16.010526315789473
+        },
+        {
+          "text": "He touched the doorframe and felt his own name carved into the grain, dated decades before his birth. As the latch clicked, Elias understood he was finally home.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome extreme close up of a name carved in old wood, slow zoom out",
+          "stock_query": "carved wood texture",
+          "animation_type": "zoom",
+          "duration_estimate": 16.736842105263158
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
