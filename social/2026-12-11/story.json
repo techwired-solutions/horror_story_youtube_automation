@@ -1,0 +1,83 @@
+{
+  "title": "The Silver Ledger",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "[FICTION] Elias buffed the brass counter under the dim lobby lights, his movements rhythmic and weary as the clock neared three.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome shot of a tired hotel clerk polishing a brass counter in a dark lobby",
+          "stock_query": "luxury hotel lobby dark night",
+          "animation_type": "zoom",
+          "duration_estimate": 11.852631578947369
+        },
+        {
+          "text": "A guest in a shimmering silver coat arrived without a sound, bringing with her the sharp scent of cold rain and ozone.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome long shot of a woman in a silver coat standing in a fog-filled hotel entrance",
+          "stock_query": "woman in coat dark fog",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "As she signed the ledger, Elias noticed her hand left no shadow on the page, a subtle wrongness that made his skin prickle.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome close up of a hand writing in a ledger with no shadow visible",
+          "stock_query": "writing in old book",
+          "animation_type": "zoom",
+          "duration_estimate": 13.105263157894738
+        },
+        {
+          "text": "He watched her pass the grand lobby mirror, yet the glass showed only the empty, velvet chairs and the flickering fireplace.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome reflection of an empty lobby in a large ornate mirror",
+          "stock_query": "ornate mirror reflection empty room",
+          "animation_type": "zoom",
+          "duration_estimate": 11.852631578947369
+        },
+        {
+          "text": "The glass remembers, Elias whispered to the silence, his heart hammering against his ribs like a trapped bird.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.2,
+          "image_prompt": "monochrome close up of a man's face looking terrified in the shadows",
+          "stock_query": "man face shadow fear",
+          "animation_type": "zoom",
+          "duration_estimate": 10.673684210526316
+        },
+        {
+          "text": "He stepped toward the mirror, desperate to confirm his own existence against the mounting, heavy dread.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome slow zoom into a dark mirror",
+          "stock_query": "dark mirror glass texture",
+          "animation_type": "zoom",
+          "duration_estimate": 10.221052631578948
+        },
+        {
+          "text": "The silver surface remained a perfect, hollow void, revealing that he had vanished into the hotel's history long before his shift began.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome reflection showing only a dark empty hallway where the man should be",
+          "stock_query": "empty dark hotel hallway",
+          "animation_type": "zoom",
+          "duration_estimate": 13.578947368421053
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
