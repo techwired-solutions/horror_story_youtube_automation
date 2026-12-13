@@ -1,0 +1,83 @@
+{
+  "title": "The Lung of the Abyss",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low frequency oceanic drone",
+      "beats": [
+        {
+          "text": "On December 13, 2026, Elias adjusted his headset as the static of the North Sea hummed against his ears like cold bees.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome cinematic shot of dark choppy sea waves at night",
+          "stock_query": "dark ocean night monochrome",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "Frequency 104.2 had been dead for decades, yet it now pulsed with a rhythmic clicking that mirrored his own frantic heartbeat.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "extreme close up of vintage radio dials and glowing vacuum tubes",
+          "stock_query": "vintage radio dials",
+          "animation_type": "zoom",
+          "duration_estimate": 11.852631578947369
+        },
+        {
+          "text": "The light is dry down here, a voice rasped, sounding like grinding shells but carrying the unmistakable, whistling cadence of his father.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "underwater abyss with dark shadows and floating silt monochrome",
+          "stock_query": "underwater abyss",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "Elias tracked the signal to a ravine where the iron tower lay crumpled, its shattered lens staring upward like a dead eye.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "sunken rusted iron lighthouse on the dark ocean floor monochrome",
+          "stock_query": "underwater shipwreck lighthouse",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "The light is dry down here, the radio repeated, vibrating through his marrow as his oxygen alarm wailed a sudden, sharp warning.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "close up of a diver's helmet reflecting a faint strange light underwater",
+          "stock_query": "underwater diver helmet",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "He watched his air supply plummeting, the gas siphoning through the radio headset and into the hungry, rusted tower.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.8,
+          "image_prompt": "stream of air bubbles being sucked into a dark metal vent underwater",
+          "stock_query": "underwater air bubbles",
+          "animation_type": "zoom",
+          "duration_estimate": 11.8
+        },
+        {
+          "text": "His father wasn't calling for rescue; he merely needed a fresh pair of lungs to keep the light burning.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "darkness with a single faint glowing light deep in the silt",
+          "stock_query": "darkness light distance",
+          "animation_type": "zoom",
+          "duration_estimate": 12.0
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
