@@ -1,0 +1,73 @@
+{
+  "title": "The Final Delivery",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias turned the wheel, but the GPS only circled back to the same suburban driveway on this cold night in December 2026.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "A monochrome shot of a delivery van on a dark foggy suburban street, slow zoom.",
+          "stock_query": "foggy suburban street night monochrome",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "Every address on his manifest led to the same chipped blue door and the same overgrown hydrangea bush.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "A close up of a chipped blue wooden door under a flickering light, monochrome, long hold.",
+          "stock_query": "old wooden door night monochrome",
+          "animation_type": "zoom",
+          "duration_estimate": 10.473684210526317
+        },
+        {
+          "text": "He whispered to the empty cabin, \"The porch light is always on,\" feeling a chill that no heater could touch.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 0.8,
+          "image_prompt": "Interior of a dark car cabin looking out at a blurry house, monochrome, slow zoom.",
+          "stock_query": "car interior night fog",
+          "animation_type": "zoom",
+          "duration_estimate": 11.326315789473686
+        },
+        {
+          "text": "The packages in the back were addressed to him in his late wife’s delicate cursive, though she had been buried for years.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.2,
+          "image_prompt": "A cardboard package with elegant handwritten text in the shadows, monochrome.",
+          "stock_query": "cardboard box shadows",
+          "animation_type": "zoom",
+          "duration_estimate": 12.778947368421052
+        },
+        {
+          "text": "Elias stepped into the damp fog, murmuring one last time, \"The porch light is always on.\"",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.8,
+          "image_prompt": "A silhouette of a man walking toward a house in heavy fog, monochrome.",
+          "stock_query": "man walking in fog night",
+          "animation_type": "zoom",
+          "duration_estimate": 10.221052631578948
+        },
+        {
+          "text": "He pushed the door open to find another version of himself waiting at the table, finally ready to take his place.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "A dark kitchen interior with a man sitting alone at a table, monochrome, slow zoom.",
+          "stock_query": "dark kitchen table silhouette",
+          "animation_type": "zoom",
+          "duration_estimate": 13.052631578947368
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
