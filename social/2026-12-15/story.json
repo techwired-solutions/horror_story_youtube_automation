@@ -1,0 +1,63 @@
+{
+  "title": "The Silver Gelatin Trap",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low dark drone",
+      "beats": [
+        {
+          "text": "Elias kept his father’s 1954 picnic photo on the nightstand, a monochrome anchor in a house that felt far too empty. He whispered to the silent faces every night, 'the glass is thin,' a nonsensical habit born from grief.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "extreme close up of an old monochrome family photo on a dusty nightstand, dark room, fog",
+          "stock_query": "old vintage family photograph",
+          "animation_type": "zoom",
+          "duration_estimate": 21.326315789473686
+        },
+        {
+          "text": "On the morning of December 15th, 2026, the sun hit the frame and revealed a smudge that wasn't there before. The background hiker, once a tiny speck near the treeline, was now standing directly behind his father’s shoulder.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.9,
+          "image_prompt": "black and white vintage photo of a picnic with a blurry figure in the background leaning in close",
+          "stock_query": "black and white forest background",
+          "animation_type": "zoom",
+          "duration_estimate": 20.9
+        },
+        {
+          "text": "He touched the cold surface, noticing the hiker wore a modern wristwatch and the same frayed sweater Elias was currently wearing. 'The glass is thin,' he muttered, his heart hammering like a trapped bird.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.5,
+          "image_prompt": "a hand touching the glass of a photo frame, reflection of a man in a sweater, monochrome",
+          "stock_query": "hand touching glass reflection",
+          "animation_type": "zoom",
+          "duration_estimate": 19.394736842105264
+        },
+        {
+          "text": "He realized the hiker’s eyes weren't looking at the camera, but were fixed with desperate longing on the living room Elias stood in.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 0.8,
+          "image_prompt": "close up of eyes in an old photograph looking out with fear, monochrome",
+          "stock_query": "scary vintage eyes close up",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "As the silver gelatin rippled like water, Elias felt the room grow two-dimensional and cold, finally understanding that he wasn't looking at history, but at his new home.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "a room turning into a flat black and white image, dark fog, cinematic",
+          "stock_query": "monochrome dark empty room",
+          "animation_type": "zoom",
+          "duration_estimate": 16.736842105263158
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
