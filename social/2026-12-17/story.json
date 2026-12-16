@@ -1,0 +1,73 @@
+{
+  "title": "The Midnight Data Plan",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "On the night of December 17, 2026, Elias watched the screen glow, a pale blue eye in the midnight room, waiting for a sound that never came while he was awake.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome dark bedroom night, fog, slow zoom on a glowing smartphone screen",
+          "stock_query": "monochrome dark bedroom night",
+          "animation_type": "zoom",
+          "duration_estimate": 17.115789473684213
+        },
+        {
+          "text": "He knew the rule: the connection is established only in the deep silence of his dreams, when his heart rate slowed to a crawl.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "blinking blue light from a phone in a dark foggy room, monochrome",
+          "stock_query": "glowing smartphone screen dark room",
+          "animation_type": "zoom",
+          "duration_estimate": 13.431578947368422
+        },
+        {
+          "text": "He finally rigged a recorder, desperate to hear the voice that whispered while his eyes darted under closed lids during those hours of missing memory.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "vintage voice recorder macro, monochrome, slow zoom",
+          "stock_query": "vintage voice recorder macro",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "The connection is established, he muttered, hearing his own recorded voice reciting secrets in a digital monotone to a hungry, unseen listener.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "dark fog swirling in a monochrome room, slow zoom",
+          "stock_query": "dark fog monochrome",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "The phone rang one last time while he was wide awake, vibrating against his nightstand like a cold, metal parasite.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.8,
+          "image_prompt": "smartphone vibrating on a wooden table, monochrome, dark background",
+          "stock_query": "vibrating phone dark",
+          "animation_type": "zoom",
+          "duration_estimate": 12.326315789473686
+        },
+        {
+          "text": "As he reached for it, Elias felt the copper wires already growing from his own temple, threading perfectly into the receiver.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.0,
+          "image_prompt": "close up of a human temple with wires, monochrome, dark fog, long hold",
+          "stock_query": "human ear macro monochrome",
+          "animation_type": "zoom",
+          "duration_estimate": 12.052631578947368
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
