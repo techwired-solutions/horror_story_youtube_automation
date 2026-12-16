@@ -1,0 +1,63 @@
+{
+  "title": "The Midnight Mirror",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low dark drone",
+      "beats": [
+        {
+          "text": "Elias sat in the sterile quiet of the server room, his only company the low hum of cooling fans and the faint, biting scent of ozone.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome wide shot of a dark server room with small blinking green lights",
+          "stock_query": "dark server room",
+          "animation_type": "zoom",
+          "duration_estimate": 14.48421052631579
+        },
+        {
+          "text": "He idly clicked through the archive, stopping when his pulse spiked at a folder timestamped for tomorrow, December 16, 2026. The clock is always right.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome close up of a glowing computer monitor in a pitch black room showing file dates",
+          "stock_query": "computer monitor screen dark",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "The footage showed this very room, where his future self sat perfectly still, until the digital Elias turned to stare directly into the camera lens. The clock is always right.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome security camera footage of a man sitting at a desk looking at the viewer",
+          "stock_query": "security camera view room",
+          "animation_type": "zoom",
+          "duration_estimate": 17.789473684210527
+        },
+        {
+          "text": "A shadow on the screen stepped from the darkness behind his digital chair, raising a heavy blade just as the real office door clicked open behind him.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.2,
+          "image_prompt": "monochrome shot of a dark office door handle slowly rotating in the fog",
+          "stock_query": "door handle turning",
+          "animation_type": "zoom",
+          "duration_estimate": 15.410526315789474
+        },
+        {
+          "text": "He did not turn around; he simply watched his own end play out in high definition, knowing the clock is always right.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 0.5,
+          "image_prompt": "monochrome silhouette of a person standing in a doorway shrouded in dark fog",
+          "stock_query": "silhouette in doorway",
+          "animation_type": "zoom",
+          "duration_estimate": 12.078947368421053
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
