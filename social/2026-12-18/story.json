@@ -1,0 +1,63 @@
+{
+  "title": "The Admission of Room 404",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "This story is a work of fiction. The fluorescent hum in Ward B always sounds like a choir of cicadas, a dry vibration that masks the silence of the dying.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome dark hospital hallway with flickering lights",
+          "stock_query": "dark hospital hallway",
+          "animation_type": "zoom",
+          "duration_estimate": 16.789473684210527
+        },
+        {
+          "text": "I keep my steps light and my pulse steady, even as I pass the heavy oak door of Room 404, a space they sealed years ago.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.2,
+          "image_prompt": "monochrome closed hospital door with number 404",
+          "stock_query": "hospital door",
+          "animation_type": "zoom",
+          "duration_estimate": 14.884210526315789
+        },
+        {
+          "text": "Every night at three, the scent of lavender drifts through the gap, and though the room is officially empty, the bed is still warm.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome empty hospital bed with rumpled sheets",
+          "stock_query": "empty hospital bed",
+          "animation_type": "zoom",
+          "duration_estimate": 14.131578947368421
+        },
+        {
+          "text": "I finally push inside, my hand trembling as I reach for the medical chart clipped to the foot of the frame. The bed is still warm.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome hand reaching for medical chart",
+          "stock_query": "medical chart",
+          "animation_type": "zoom",
+          "duration_estimate": 15.68421052631579
+        },
+        {
+          "text": "My own name stares back at me from the admission line, dated the night of my fatal accident, proving I am not the nurse, but the ghost.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 0.5,
+          "image_prompt": "monochrome close up of medical document with smudge",
+          "stock_query": "old document",
+          "animation_type": "zoom",
+          "duration_estimate": 14.710526315789474
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
