@@ -1,0 +1,63 @@
+{
+  "title": "The Latched Window",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias sat in the silent kitchen, the baby monitor’s base station cold and unplugged in his hand, yet a soft, rhythmic breathing crackled through the plastic mesh.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "A man sitting at a dark kitchen table holding an unplugged plastic baby monitor, moonlight filtering through a window.",
+          "stock_query": "man holding baby monitor dark kitchen",
+          "animation_type": "zoom",
+          "duration_estimate": 15.010526315789475
+        },
+        {
+          "text": "Lily had been at her mother’s for three days, but her familiar, tiny voice whispered through the dead device, saying, 'The window is latched.'",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "An empty nursery with a crib in the shadows, moonlight casting long bars across the floor.",
+          "stock_query": "empty dark nursery moonlight",
+          "animation_type": "zoom",
+          "duration_estimate": 13.431578947368422
+        },
+        {
+          "text": "He pried open the battery compartment and found it completely empty, yet the voice persisted, clearer now, repeating the phrase: 'The window is latched.'",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.5,
+          "image_prompt": "Close up of an open battery compartment of a plastic device showing only metal springs and dust.",
+          "stock_query": "empty battery compartment electronic",
+          "animation_type": "zoom",
+          "duration_estimate": 14.131578947368421
+        },
+        {
+          "text": "He walked into the nursery and saw the monitor sitting lifeless on the changing table, realizing the voice wasn't coming from the speaker, but from the glass.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.2,
+          "image_prompt": "A reflection of a man in a dark window pane, his face pale with realization.",
+          "stock_query": "man looking at dark window reflection",
+          "animation_type": "zoom",
+          "duration_estimate": 15.410526315789474
+        },
+        {
+          "text": "A pale, elongated finger tapped the exterior pane as the mimic crooned, 'The window is latched,' right before the lock clicked open from the outside.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 0.0,
+          "image_prompt": "A pale, thin finger pressing against a glass window pane from the dark outside, the lock turning.",
+          "stock_query": "hand on window outside night",
+          "animation_type": "zoom",
+          "duration_estimate": 13.157894736842106
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
