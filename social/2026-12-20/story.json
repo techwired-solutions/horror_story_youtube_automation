@@ -1,0 +1,73 @@
+{
+  "title": "The Final Fare",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias watched the odometer click over, the heater humming a low tune against the biting December frost. His last passenger sat in the back row, a silent silhouette.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.5,
+          "image_prompt": "monochrome cinematic close-up of a 2020s bus dashboard with glowing orange needles and frost on the windshield edges",
+          "stock_query": "vintage bus dashboard",
+          "animation_type": "zoom",
+          "duration_estimate": 15.23684210526316
+        },
+        {
+          "text": "\"The stop is coming,\" Elias whispered to the rearview mirror, thinking of the mounting medical bills waiting on his kitchen table.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome reflection in a bus rearview mirror showing a dark, empty bus interior with one blurred shape in the distance",
+          "stock_query": "rearview mirror reflection dark",
+          "animation_type": "zoom",
+          "duration_estimate": 11.852631578947369
+        },
+        {
+          "text": "He pulled into the final terminal, but the man in the grey coat didn't move, his presence heavy like wet wool in the humid cabin air.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome wide shot of an empty city bus interior at night with a single unmoving figure in the very back row",
+          "stock_query": "empty bus night interior",
+          "animation_type": "zoom",
+          "duration_estimate": 14.68421052631579
+        },
+        {
+          "text": "\"The stop is coming,\" the passenger replied, his voice a dry rasp that perfectly matched the rhythm of Elias’s own fading, irregular heartbeat.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome medium shot of a man in a thick wool coat seen from behind sitting in a bus seat",
+          "stock_query": "man in winter coat back",
+          "animation_type": "zoom",
+          "duration_estimate": 13.905263157894739
+        },
+        {
+          "text": "Elias looked out the windshield and realized the station was gone, replaced by an endless, white fog that swallowed the world and the road whole.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome view through a bus windshield into a dense, featureless white void of fog at night",
+          "stock_query": "thick white fog night",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "This story is fiction. The passenger reached forward, showing Elias a mirror that reflected only an empty driver’s seat, finally ending his long, weary shift.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome close-up of an empty, worn bus driver's seat with a ghost-like transparency",
+          "stock_query": "empty driver seat",
+          "animation_type": "zoom",
+          "duration_estimate": 15.157894736842106
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
