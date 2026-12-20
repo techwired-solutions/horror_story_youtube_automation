@@ -1,0 +1,73 @@
+{
+  "title": "The Postmark From Next Week",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "The first envelope slid under Elias’s door on December 21st, 2026, though the postmark was clearly stamped for one week into the future.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome dark hallway apartment floor envelope",
+          "stock_query": "apartment door floor",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "Inside, a single sentence sat in cramped, shaky script that seemed to shimmer on the heavy paper: the ink is still wet.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome handwritten letter close up",
+          "stock_query": "handwritten letter paper",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "I dismissed it as a prank until the next letter arrived, describing the exact bitter taste of the burnt tea I had not even brewed yet.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome steamy teacup in dark room",
+          "stock_query": "teacup steam dark",
+          "animation_type": "zoom",
+          "duration_estimate": 14.48421052631579
+        },
+        {
+          "text": "My heart hammered as I opened the final letter this morning; it described the frantic sound of my own pen scratching this very page.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome fountain pen writing on paper",
+          "stock_query": "fountain pen writing",
+          "animation_type": "zoom",
+          "duration_estimate": 14.131578947368421
+        },
+        {
+          "text": "I looked down at my hands, stained black and trembling, realizing I was the one sending these warnings to my past self.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome ink stained fingers shaking",
+          "stock_query": "ink stained fingers",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "I have not left this wooden chair in seven days, but the ink is still wet. This story is fiction.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome dark dusty apartment room slow zoom out",
+          "stock_query": "dark dusty room",
+          "animation_type": "zoom",
+          "duration_estimate": 11.526315789473685
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
