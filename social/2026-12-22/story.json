@@ -1,0 +1,63 @@
+{
+  "title": "The Cabin at the Center",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low eerie drone",
+      "beats": [
+        {
+          "text": "Elias marked the leaning cedar on the north ridge, but a familiar cedar-shingle cabin stood right where the map promised only empty pines.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome dark foggy pine forest with a small cabin",
+          "stock_query": "foggy pine forest cabin",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "He hiked five miles south to the deep gorge, yet the same peeling green door and smell of stale pipe tobacco greeted him through the shifting fog.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome closeup of a weathered green wooden door in fog",
+          "stock_query": "old wooden door fog",
+          "animation_type": "zoom",
+          "duration_estimate": 15.210526315789474
+        },
+        {
+          "text": "He tried to outrun the structure, but every clearing eventually revealed that slanted porch and the single, unblinking window watching his frantic approach.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome wide shot of a cabin in a misty clearing",
+          "stock_query": "misty forest clearing cabin",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "The door is always heavy, he murmured, finally gripping the brass handle to find his own half-eaten dinner still warm on the kitchen table.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome interior of a rustic cabin with a plate on a table",
+          "stock_query": "cabin interior table",
+          "animation_type": "zoom",
+          "duration_estimate": 14.131578947368421
+        },
+        {
+          "text": "He looked out the window and saw another Elias standing in the fog, realizing the forest was just a mural on the walls of his cage.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome view through a window showing a man in the fog",
+          "stock_query": "man standing in fog",
+          "animation_type": "zoom",
+          "duration_estimate": 15.68421052631579
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
