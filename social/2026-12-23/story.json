@@ -1,0 +1,53 @@
+{
+  "title": "The Silver Mirror",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "quiet drone",
+      "beats": [
+        {
+          "text": "Elias straightened his tie as the stranger stepped from the dark fog, his charcoal suit absorbing the dim lobby light like a heavy sponge.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome cinematic shot of a dark hotel lobby with thick fog outside the door",
+          "stock_query": "dark hotel lobby fog",
+          "animation_type": "zoom",
+          "duration_estimate": 13.431578947368422
+        },
+        {
+          "text": "The man stood directly before the grand, silver-backed mirror, yet the glass reflected only the empty corridor behind him and the exit sign's dull glow. The silver never lies.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome shot of a man standing before a large mirror that shows an empty room",
+          "stock_query": "empty mirror reflection",
+          "animation_type": "zoom",
+          "duration_estimate": 16.063157894736843
+        },
+        {
+          "text": "The guest did not reach for a room key; instead, he placed a pale hand against the mirror, his fingers sinking into the solid glass like heavy oil.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome close up of a hand melting into a silver mirror surface",
+          "stock_query": "hand touching mirror",
+          "animation_type": "zoom",
+          "duration_estimate": 16.53684210526316
+        },
+        {
+          "text": "As the stranger stepped fully into the reflection, Elias looked down to find his own hands turning transparent, finally understanding why the silver never lies.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome shot of a man's hands becoming ghostly and clear in a dark hotel",
+          "stock_query": "transparent hands",
+          "animation_type": "zoom",
+          "duration_estimate": 15.157894736842106
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
