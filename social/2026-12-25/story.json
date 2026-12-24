@@ -1,0 +1,53 @@
+{
+  "title": "The Ghost of Blackwood Light",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low frequency ambient drone",
+      "beats": [
+        {
+          "text": "On Christmas night, 2026, the static on my vintage receiver cleared into a voice I had not heard since the Great Shelf Collapse. (Fiction)",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome grainy footage of an old shortwave radio in a dark room",
+          "stock_query": "vintage radio static dark",
+          "animation_type": "zoom",
+          "duration_estimate": 13.431578947368422
+        },
+        {
+          "text": "'The light still burns cold,' he whispered, his tone as dry as sun-bleached bone, despite the rhythmic gurgle of salt water in the background.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome dark ocean waves with thick fog and a faint submerged glow",
+          "stock_query": "dark foggy ocean night",
+          "animation_type": "zoom",
+          "duration_estimate": 13.631578947368421
+        },
+        {
+          "text": "My father was calling from the Blackwood Light, a structure currently resting three hundred feet below the churning Atlantic, inviting me home for dinner.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome close up of a man looking terrified in the shadows",
+          "stock_query": "man face shadows fear",
+          "animation_type": "zoom",
+          "duration_estimate": 14.431578947368422
+        },
+        {
+          "text": "I tried to scream, but only salt water poured from my lungs as my bedroom walls dissolved into a dark, pressurized abyss. The light still burns cold, and now, so do I.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome underwater view of a sunken lighthouse tower with a dim light",
+          "stock_query": "sunken lighthouse underwater",
+          "animation_type": "zoom",
+          "duration_estimate": 18.842105263157894
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
