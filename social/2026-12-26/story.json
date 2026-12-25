@@ -1,0 +1,73 @@
+{
+  "title": "The Final Delivery",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low atmospheric drone",
+      "beats": [
+        {
+          "text": "On December 26, 2026, Elias stared at his GPS, the screen glowing like a cold blue eye against the freezing winter fog.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.5,
+          "image_prompt": "monochrome cinematic shot of a car dashboard at night in thick fog",
+          "stock_query": "foggy car interior night",
+          "animation_type": "zoom",
+          "duration_estimate": 12.078947368421053
+        },
+        {
+          "text": "Every address he entered led him back to the same suburban driveway, the same rusted tricycle, and his own chipped, red front door.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "black and white slow zoom on a lonely suburban house with a red door",
+          "stock_query": "creepy suburban house night",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "He drove five miles in the opposite direction, gripping the wheel until his knuckles went white, whispering, 'Shift isn't over yet.'",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.0,
+          "image_prompt": "close up of hands gripping a steering wheel in monochrome dark lighting",
+          "stock_query": "hands on steering wheel dark",
+          "animation_type": "zoom",
+          "duration_estimate": 12.052631578947368
+        },
+        {
+          "text": "But as he pulled over, the GPS chimed, and there it was again: his own house, waiting for him under the dying streetlights.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.5,
+          "image_prompt": "low angle shot of a suburban front porch with a flickering light monochrome",
+          "stock_query": "dark front porch night",
+          "animation_type": "zoom",
+          "duration_estimate": 13.605263157894738
+        },
+        {
+          "text": "Elias walked up the path, the third step squeaking under his boot just as the door swung open to reveal himself standing in the hallway.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome shot of a dark hallway with a silhouette of a man",
+          "stock_query": "dark hallway silhouette",
+          "animation_type": "zoom",
+          "duration_estimate": 13.957894736842107
+        },
+        {
+          "text": "The man inside reached out to take the package, smiling softly as Elias realized he was no longer the driver, but the delivery itself.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "extreme close up of a hand reaching out from the shadows monochrome",
+          "stock_query": "hand reaching out dark",
+          "animation_type": "zoom",
+          "duration_estimate": 14.631578947368421
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
