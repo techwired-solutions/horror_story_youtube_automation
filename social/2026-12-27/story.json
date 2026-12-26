@@ -1,0 +1,63 @@
+{
+  "title": "The Silver Border",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low eerie drone",
+      "beats": [
+        {
+          "text": "This original work of fiction begins with Elias, who kept a 1954 wedding portrait on his desk, finding comfort in his grandfather’s steady gaze during the long nights.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome close up of a vintage wedding photograph on a dark wood desk, dark fog, slow zoom",
+          "stock_query": "vintage photo desk",
+          "animation_type": "zoom",
+          "duration_estimate": 15.53684210526316
+        },
+        {
+          "text": "He woke on December 27, 2026, to find the heavy silver frame lying face down on the floor, while a sharp, dry scent of ozone filled the freezing room.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome silver picture frame lying face down on a dark floor, dramatic lighting, dark fog, slow zoom",
+          "stock_query": "fallen picture frame",
+          "animation_type": "zoom",
+          "duration_estimate": 16.063157894736843
+        },
+        {
+          "text": "The frame knows. He turned it over with trembling fingers, but the happy couple had vanished, replaced by a monochrome view of his own cluttered, empty living room.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome photograph inside a frame showing a modern living room interior, grainy texture, slow zoom",
+          "stock_query": "monochrome living room",
+          "animation_type": "zoom",
+          "duration_estimate": 15.53684210526316
+        },
+        {
+          "text": "In the center of the image, a younger version of Elias sat frozen in his armchair, his eyes wide with terror as he pointed directly at the glass.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome close up of a man in an old photo pointing his finger at the viewer, terror in eyes, slow zoom",
+          "stock_query": "man pointing camera",
+          "animation_type": "zoom",
+          "duration_estimate": 16.53684210526316
+        },
+        {
+          "text": "The frame knows. Elias looked down at his own hands and saw his skin turning into brittle, ink-stained paper as he was pulled silently into the silver border.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome shot of human hands turning into old weathered paper, ink stains, slow fade out",
+          "stock_query": "weathered paper texture",
+          "animation_type": "zoom",
+          "duration_estimate": 16.236842105263158
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
