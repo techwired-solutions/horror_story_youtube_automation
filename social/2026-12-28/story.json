@@ -1,0 +1,53 @@
+{
+  "title": "The Tomorrow Feed",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "disturbing ambient drone",
+      "beats": [
+        {
+          "text": "The basement air is stale, smelling of ozone and the dry, artificial heat pouring off the server racks. I checked the timestamp on Monitor Four, but the glowing green numbers read December 28th, 2026—tomorrow.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome close-up of a security monitor showing a future date, grainy CCTV style, dark basement background",
+          "stock_query": "security monitor digital clock",
+          "animation_type": "zoom",
+          "duration_estimate": 18.694736842105264
+        },
+        {
+          "text": "I watched my own back on the screen, my future self leaning forward just as I was doing in this moment. The screen knows best, I whispered to the empty room, feeling a chill settle into my bones.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome shot from behind a security guard looking at a screen showing himself from the same angle",
+          "stock_query": "man sitting in front of computer monitors dark room",
+          "animation_type": "zoom",
+          "duration_estimate": 21.0
+        },
+        {
+          "text": "On the monitor, a grey, withered hand reached out from the glass and gripped the future version of my throat. I sat paralyzed as those same cold, textured fingers began to emerge from the physical screen before me.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome extreme close up of a grey hand coming out of a television screen, dark fog around the edges",
+          "stock_query": "hand reaching out of monitor",
+          "animation_type": "zoom",
+          "duration_estimate": 21.8
+        },
+        {
+          "text": "I didn't scream when the glass turned to liquid, pulling me into the silent, digital void. The screen knows best, and tomorrow, a new guard will sit here to watch me vanish all over again.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome empty security desk with a glowing screen, thick dark fog rolling across the floor",
+          "stock_query": "empty dark office chair",
+          "animation_type": "zoom",
+          "duration_estimate": 20.42105263157895
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
