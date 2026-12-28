@@ -1,0 +1,63 @@
+{
+  "title": "The Midnight Receiver",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "distorted ambient drone",
+      "beats": [
+        {
+          "text": "Elias kept his phone on the nightstand, its screen a cold, blue eye watching him drift into the heavy silence of a December night.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome close up of a smartphone on a wooden nightstand in a dark room",
+          "stock_query": "dark bedroom nightstand",
+          "animation_type": "zoom",
+          "duration_estimate": 13.631578947368421
+        },
+        {
+          "text": "The device never chirped while he sat awake, but the moment deep sleep took him, the vibration would rattle his very teeth. Answer the weight.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.2,
+          "image_prompt": "monochrome slow zoom on a man sleeping fitfully in shadows",
+          "stock_query": "sleeping man shadows",
+          "animation_type": "zoom",
+          "duration_estimate": 14.357894736842105
+        },
+        {
+          "text": "He grew thin and hollow-eyed, haunted by the digital ghost that demanded he answer the weight every time his consciousness finally slipped away.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "dark fog rolling across a bedroom floor in monochrome",
+          "stock_query": "dark fog floor",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "Determined to see the caller, Elias set a hidden camera to record his bedside, hoping to catch the phantom signal that stole his rest. 1.5 seconds of silence.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.5,
+          "image_prompt": "grainy monochrome security camera footage of a bed",
+          "stock_query": "security camera bedroom",
+          "animation_type": "zoom",
+          "duration_estimate": 16.236842105263158
+        },
+        {
+          "text": "The footage showed Elias sitting bolt upright at 3:00 AM, his eyes wide and milky, hearing his own awake voice on the line begging his sleeping self to never wake up.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome extreme close up of a man's staring wide eye",
+          "stock_query": "staring eye close up",
+          "animation_type": "zoom",
+          "duration_estimate": 18.315789473684212
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
