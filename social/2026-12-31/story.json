@@ -1,0 +1,83 @@
+{
+  "title": "The Unplugged Feed",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low frequency ambient drone",
+      "beats": [
+        {
+          "text": "Elias sat in the dim kitchen, the plastic baby monitor resting on the marble island, its power cord coiled like a dead snake.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome close up of a disconnected baby monitor on a kitchen counter, dark shadows, cinematic fog",
+          "stock_query": "dark kitchen counter",
+          "animation_type": "zoom",
+          "duration_estimate": 12.905263157894739
+        },
+        {
+          "text": "He had pulled the plug an hour ago to save the failing battery, yet a soft, rhythmic breathing pulsed from the small speaker.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.5,
+          "image_prompt": "monochrome shot of a power cord lying on the floor, disconnected, slow camera movement",
+          "stock_query": "unplugged power cord",
+          "animation_type": "zoom",
+          "duration_estimate": 12.605263157894738
+        },
+        {
+          "text": "The house was a tomb of monochrome shadows and settling dust, until a small, wet giggle broke the heavy silence.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "shadowy hallway with dark fog, monochrome aesthetic, long hold",
+          "stock_query": "dark hallway shadows",
+          "animation_type": "zoom",
+          "duration_estimate": 11.326315789473686
+        },
+        {
+          "text": "The signal is clear, a tiny voice whispered through the unpowered mesh, sending a cold sweat prickling down his neck.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.0,
+          "image_prompt": "extreme close up of a speaker grill, monochrome, dark textures",
+          "stock_query": "speaker mesh",
+          "animation_type": "zoom",
+          "duration_estimate": 11.526315789473685
+        },
+        {
+          "text": "Elias looked down at the infant sleeping soundly in the carrier strapped to his own chest, his heart hammering against the baby’s back.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome shot of a father's hands clutching a baby carrier, dark background",
+          "stock_query": "father holding baby",
+          "animation_type": "zoom",
+          "duration_estimate": 13.105263157894738
+        },
+        {
+          "text": "He stared at the disconnected device and realized the sound wasn't coming from the nursery upstairs at all.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome wide shot of the dark kitchen, Elias sitting alone, heavy fog in the corners",
+          "stock_query": "dark lonely kitchen",
+          "animation_type": "zoom",
+          "duration_estimate": 11.473684210526317
+        },
+        {
+          "text": "The speaker was broadcasting the wet breathing of something standing directly behind his chair, whispering, the signal is clear.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 1.5,
+          "image_prompt": "monochrome silhouette of a tall figure standing in the shadows behind a chair",
+          "stock_query": "scary shadow figure",
+          "animation_type": "zoom",
+          "duration_estimate": 11.5
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
