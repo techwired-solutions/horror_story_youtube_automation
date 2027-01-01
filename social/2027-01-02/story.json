@@ -1,0 +1,83 @@
+{
+  "title": "Postmarked for Next Week",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low ominous drone",
+      "beats": [
+        {
+          "text": "Fiction: Elias found the first envelope on January 2nd, 2027, though the postmark was clearly stamped for the following Thursday.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome slow zoom on a plain white envelope lying on a dark hardwood floor near a door gap",
+          "stock_query": "envelope on floor",
+          "animation_type": "zoom",
+          "duration_estimate": 11.326315789473686
+        },
+        {
+          "text": "Inside, a single handwritten sentence sat on the cream-colored cardstock, mocking his sense of time: the ink is still wet.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 0.9,
+          "image_prompt": "monochrome close up of elegant handwriting on heavy paper, faint fog drifting across the frame",
+          "stock_query": "handwritten letter close up",
+          "animation_type": "zoom",
+          "duration_estimate": 11.426315789473685
+        },
+        {
+          "text": "Each night brought a new letter detailing his private anxieties, even the exact way he gripped his cold coffee in the dark.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome shot of a man sitting alone at a kitchen table in a shadow-filled apartment",
+          "stock_query": "man sitting alone dark room",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "He barricaded the door, yet the letters slid through the gap, smelling of ozone and his own forgotten cologne.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 0.9,
+          "image_prompt": "monochrome view of a door with multiple locks and a chair pushed against the handle, dark fog beneath the door",
+          "stock_query": "barricaded door",
+          "animation_type": "zoom",
+          "duration_estimate": 10.9
+        },
+        {
+          "text": "The final note arrived early, stating that the heavy silence had already swallowed his reflection, and the ink is still wet.",
+          "voice": "male",
+          "delivery": "whisper",
+          "pause_after": 1.6,
+          "image_prompt": "monochrome slow zoom into a dusty mirror where a man's face is missing, only a dark void remains",
+          "stock_query": "blurred mirror reflection",
+          "animation_type": "zoom",
+          "duration_estimate": 12.652631578947368
+        },
+        {
+          "text": "He touched the paper and watched his hand dissolve into a dark, viscous smudge that dripped slowly against the floorboards.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome extreme close up of a hand turning into liquid black ink and dripping onto wood",
+          "stock_query": "ink dripping",
+          "animation_type": "zoom",
+          "duration_estimate": 11.526315789473685
+        },
+        {
+          "text": "Elias wasn't a man living in an apartment anymore; he was just a series of words being rewritten by a phantom.",
+          "voice": "male",
+          "delivery": "ending",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome wide shot of an empty, fog-filled apartment with a single pen lying on the floor",
+          "stock_query": "empty dark apartment",
+          "animation_type": "zoom",
+          "duration_estimate": 13.052631578947368
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
