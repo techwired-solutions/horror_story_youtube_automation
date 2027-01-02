@@ -1,0 +1,53 @@
+{
+  "title": "The Migrating Hearth",
+  "story_kind": "fiction",
+  "parts": [
+    {
+      "part_number": 1,
+      "music_mood": "low hum drone",
+      "beats": [
+        {
+          "text": "Elias first spotted the cabin on the north ridge, its crooked shutter rattling like a loose tooth in the bitter mountain wind.",
+          "voice": "male",
+          "delivery": "calm",
+          "pause_after": 0.8,
+          "image_prompt": "monochrome dark forest with a small cabin in dense fog",
+          "stock_query": "creepy forest cabin fog",
+          "animation_type": "zoom",
+          "duration_estimate": 12.378947368421054
+        },
+        {
+          "text": "Two days later, he found the same splintered porch and heavy cedar smell five miles south by the frozen creek; the chimney never smokes.",
+          "voice": "male",
+          "delivery": "unease",
+          "pause_after": 1.0,
+          "image_prompt": "monochrome close up of a wooden cabin porch in the snow",
+          "stock_query": "old wooden cabin exterior",
+          "animation_type": "zoom",
+          "duration_estimate": 13.631578947368421
+        },
+        {
+          "text": "Seeking shelter from the deepening mist, Elias finally stepped through the threshold and found his late father’s favorite armchair waiting in the center of the room.",
+          "voice": "male",
+          "delivery": "dread",
+          "pause_after": 1.8,
+          "image_prompt": "monochrome interior of a cabin with one chair and dust motes",
+          "stock_query": "dark cabin interior armchair",
+          "animation_type": "zoom",
+          "duration_estimate": 15.48421052631579
+        },
+        {
+          "text": "As the floorboards began to pulse with a wet, rhythmic heat, he realized the chimney never smokes because it is actually a throat.",
+          "voice": "male",
+          "delivery": "reveal",
+          "pause_after": 2.0,
+          "image_prompt": "monochrome macro shot of organic wall texture pulsing",
+          "stock_query": "dark organic texture",
+          "animation_type": "zoom",
+          "duration_estimate": 14.105263157894738
+        }
+      ]
+    }
+  ],
+  "disclosure": "An original fictional horror story. Visuals are illustrative."
+}
